@@ -1,5 +1,7 @@
 # Shijie Li
 
+[![ORCID 0009-0003-7737-617X](https://img.shields.io/badge/ORCID-0009--0003--7737--617X-557600?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-7737-617X)
+
 I'm a PhD candidate in experimental atomic physics at the Australian National University. I study ultracold metastable helium, using light to shape atomic clouds and a single-atom detector to measure correlations between atoms.
 
 ## Software I build for the lab
