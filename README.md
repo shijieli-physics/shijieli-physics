@@ -1,6 +1,6 @@
 # Shijie Li
 
-[![ORCID 0009-0003-7737-617X](https://img.shields.io/badge/ORCID-0009--0003--7737--617X-557600?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-7737-617X)
+[![ORCID 0009-0003-7737-617X](https://img.shields.io/badge/ORCID-0009--0003--7737--617X-557600?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-7737-617X) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/shijie-li-345b1b286/)
 
 I'm a PhD candidate in experimental atomic physics at the Australian National University. I study ultracold metastable helium, using light to shape atomic clouds and a single-atom detector to measure correlations between atoms.
 
